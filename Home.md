@@ -13,8 +13,9 @@ meta-sp utilizes TPM module and you can get it at mid-october 2015, in Korea.
 * openvpn (keys not binded to TPM yet)
 * ecryptfs with TPM binding
 * web management using luci from openwrt
-#### Build for Intel Edison Howto
-Just a moment...
+
 ### Raspberry PI
+
 ### Raspberry PI 2
+
 ### BeagleBone Black
