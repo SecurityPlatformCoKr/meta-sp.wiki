@@ -10,7 +10,7 @@ meta-sp utilizes TPM module and you can get it at mid-october 2015, in Korea.
 * edison src version: edison-src-ww18-15.tgz (scheduled to update to ww25.5-15)
 * verified boot - u-boot v2014.07
 * TPM support - tpm_i2c_atmel, trousers, tpm-tools
-* openvpn (keys not binded to TPM yet)
+* openvpn (keys not bound to TPM yet)
 * ecryptfs with TPM binding
 * web management using luci from openwrt
 
