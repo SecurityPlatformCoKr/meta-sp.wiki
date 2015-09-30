@@ -8,8 +8,8 @@ TPM Initialization follows next steps:
 These operations must be handled via USB connection.
 
 ## set Edison boot target as runlevel1
-    fw_setenv bootargs_target runlevel1
-    reboot
+    # fw_setenv bootargs_target runlevel1
+    # reboot
 ## clear TPM & reboot
     Welcome to rescue mode! Type "systemctl default" or ^D to enter default mode.
     Type "journalctl -xb" to view system logs. Type "systemctl reboot" to reboot.
@@ -20,7 +20,7 @@ These operations must be handled via USB connection.
     # tpm_clear -f
     TPM Successfuly Cleared.  You need to reboot to complete this operation. After 
     reboot the TPM will be in the default state: unowned, disabled and inactive.
-
+    # reboot
 ## set TPM active & reboot
 `systemctl start ii2c` and `systemctl start eni2ctpm` are just getting ready for trousers service. `ii2c` sets GPIO of Edison as i2c-ready. `eni2ctpm` makes TPM recognized at the given address. After the services done, the Edison system gets ready for TrouSerS service.
 
