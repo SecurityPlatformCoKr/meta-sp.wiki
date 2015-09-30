@@ -18,11 +18,12 @@ These operations must be handled via USB connection.
     # systemctl start eni2ctpm
     # systemctl start trousers
     # tpm_clear -f
-    TPM Successfuly Cleared.  You need to reboot to complete this operation.  After 
+    TPM Successfuly Cleared.  You need to reboot to complete this operation. After 
     reboot the TPM will be in the default state: unowned, disabled and inactive.
 
 ## set TPM active & reboot
 `systemctl start ii2c` and `systemctl start eni2ctpm` are just getting ready for trousers service. `ii2c` sets GPIO of Edison as i2c-ready. `eni2ctpm` makes TPM recognized at the given address. After the services done, the Edison system gets ready for TrouSerS service.
+
     Welcome to rescue mode! Type "systemctl default" or ^D to enter default mode.
     Type "journalctl -xb" to view system logs. Type "systemctl reboot" to reboot.
     System Maintenance Mode
