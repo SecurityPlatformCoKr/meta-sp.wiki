@@ -15,6 +15,7 @@ Decompress tgz file and run setup.sh. This file checks out many git repositories
 
 ## Add meta-sp
 
+    cd /opt/edison-src
     mkdir sp
     cd sp
     git clone https://github.com/flihp/meta-measured.git
