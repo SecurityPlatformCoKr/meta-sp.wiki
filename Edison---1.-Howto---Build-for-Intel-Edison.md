@@ -22,6 +22,7 @@ Decompress tgz file and run setup.sh. This file checks out many git repositories
     git clone https://github.com/SecurityPlatformCoKr/meta-sp.git
 
 edit /opt/edison-src/build/conf/bblayers.conf like this:
+
     # LAYER_CONF_VERSION is increased each time build/conf/bblayers.conf
     # changes incompatibly
     LCONF_VERSION = "6"
