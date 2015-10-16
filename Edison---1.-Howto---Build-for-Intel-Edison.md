@@ -71,7 +71,7 @@ Because u-boot uses other kernel image format than existing one, intel's postBui
     ../sp/meta-sp/meta-sp-edison/utils/flash/postBuild.sh 
 
 ### Install image on Intel Edison
-to update, you must change boot-loader using flashall.sh with --recovery option. To use --recover option you must install xfstk-dldr-linux
+to update, you must change boot-loader using flashall.sh with --recovery option. To use --recovery option, you must install xfstk-dldr-linux
 
     cd toFlash
     ./flashall.sh --recovery
