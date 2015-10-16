@@ -51,8 +51,12 @@ edit /opt/edison-src/build/conf/bblayers.conf like this:
       "
 
 just remove files breaking integrity
-    rm -f /opt/edison-src/sp/meta-measured/recipes-kernel/linux/linux-yocto_3.19.bbappend
+
     rm -f /opt/edison-src/sp/meta-measured/networking-layer/recipes-support/strongswan/strongswan_5.3.0.bbappend
+
+Add one to the last part of /opt/edison-src/build/conf/local.conf:
+
+    BBMASK = "meta-measured/recipes-kernel/linux/linux-yocto_4.%.bbappend"
 
 ### Build with bitbake
     source poky/oe-init-build-env
