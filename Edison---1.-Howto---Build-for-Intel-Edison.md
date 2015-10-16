@@ -61,7 +61,7 @@ Add one to the last part of /opt/edison-src/build/conf/local.conf:
 Fix some codes in meta-intel-edison/:
 
     cd /opt/edison-src/meta-intel-edison
-    cd patch -p1 < ../sp/meta-sp/meta-sp-edison/utils/upstream.patch/meta-intel-edison-upstream.patch
+    patch -p1 < ../sp/meta-sp/meta-sp-edison/utils/upstream.patch/meta-intel-edison-upstream.patch
 
 ### Build with bitbake
     source poky/oe-init-build-env
