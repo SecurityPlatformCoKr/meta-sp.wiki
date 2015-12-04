@@ -2,7 +2,7 @@ Welcome to the meta-sp wiki!
 
 meta-sp is a set of yocto-recipes running on Intel Edison, Raspberry PI, and BeagleBone Black.
 
-meta-sp utilizes TPM module and you can get it at mid-october 2015, in Korea.
+meta-sp utilizes TPM module and you can get it at http://storefarm.naver.com/cubebite .
 
 ## Current status
 
@@ -25,7 +25,7 @@ meta-sp wiki 입니다.
 
 meta-sp는, yocto 리눅스 기반의 meta 레이어입니다. Intel Edison, Raspberry PI, and BeagleBone Black 같은 오픈소스 하드웨어 플랫폼을 지원합니다.
 
-meta-sp가 제대로 동작하려면 TPM 모듈이 필요합니다. 2015년 10월이 가기 전에 발매할 수 있을 것 같습니다.
+meta-sp가 제대로 동작하려면 TPM 모듈이 필요합니다. http://storefarm.naver.com/cubebite 에서 판매합니다. "CUBE TPM Module"을 구매하시면 됩니다. 미리 빌드한 OS 이미지는 [RaspberryPI2용 이미지](https://drive.google.com/file/d/0B-dRl8j7FAzrLWlxaEFhMjU1YU0/view?usp=sharing)에서 받을 수 있습니다.
 
 ## 현재 상태
 
